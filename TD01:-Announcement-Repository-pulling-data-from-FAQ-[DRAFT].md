@@ -1,1 +1,0 @@
-Currently Announcements are stored in FAQ, maybe they should have their own table?
