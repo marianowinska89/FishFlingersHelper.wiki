@@ -1,1 +1,0 @@
- Application Types, Currently the type is checked programatically instead of being stored in the database.
